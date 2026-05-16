@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products Layout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .main-title {
+            margin-bottom: 40px;
+            font-size: 24px;
+            color: #333;
+        }
+
+        /* Container for the 3 products */
+        .products-grid {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        /* Individual Card Structure */
+        .product-card {
+            background: white;
+            width: 280px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+
+        /* "Head" - The Image section */
+        .card-head {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        .card-head img {
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+        }
+
+        /* "Body" - The text content section */
+        .card-body {
+            padding: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .product-name {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .description {
+            font-size: 13px;
+            color: #777;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .price {
+            color: #f39c12; /* Orange color from image */
+            font-weight: bold;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        /* Add to Cart Button */
+        .add-btn {
+            background-color: #27ae60; /* Green color from image */
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.3s ease;
+        }
+
+        /* Hover effect requested in query */
+        .add-btn:hover {
+            background-color: #219150; /* Darker green on hover */
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="main-title">Our Products</h1>
+
+    <div class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card">
+            <div class="card-head">
+                <img src="https://placeholder.com" alt="Laptop">
+            </div>
+            <div class="card-body">
+                <div class="product-name">Product 1</div>
+                <div class="description">High-quality product that meets your needs.</div>
+                <span class="price">$805.08</span>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+            <div class="card-head">
+                <img src="https://placeholder.com" alt="Bag">
+            </div>
+            <div class="card-body">
+                <div class="product-name">Product 2</div>
+                <div class="description">Excellent craftsmanship and durable design.</div>
+                <span class="price">$11.50</span>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+            <div class="card-head">
+                <img src="https://placeholder.com" alt="Keyboard">
+            </div>
+            <div class="card-body">
+                <div class="product-name">Product 3</div>
+                <div class="description">Reliable and affordable choice for everyone.</div>
+                <span class="price">$12.00</span>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
